@@ -1,4 +1,6 @@
 ## Hi there 👋
+#  Intro CTF
+My solutions for the Intro CTF challenges. 
 
 <!--
 **KojoBaah526/KojoBaah526** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
